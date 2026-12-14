@@ -1,6 +1,6 @@
-<h1 align="center">
-      <img src="https://media.giphy.com/media/qgQUggCGvnkNC/giphy.gif" width="700">  <br>
-</h1>
+<p align="center">
+  <img src="assets/bannergit.PNG" width="100%" alt="Turning ideas into reality">
+</p>
 
 <a align="right" href="https://app.daily.dev/lalolel"><img align="right" src="https://api.daily.dev/devcards/v2/ViPfCjkOIeySyy17CJe7q.png?type=default&r=n2r" width="40%" alt="Lauris's Dev Card"/></a>
 
@@ -28,11 +28,11 @@ Researching algorithmic trading systems and real-time streaming pipelines, activ
 
 | **Languages** | **Data Engineering & Big Data** |
 | --- | --- |
-| <img src="https://skillicons.dev/icons?i=python,cpp,rust,sql,java,scala,r,bash" /> | <div align="left"><img src="https://skillicons.dev/icons?i=kafka,spark,airflow,hadoop,rabbitmq" />&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;<img width="48px" height="48px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apache/apache-original.svg"/>&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;<img width="48px" height="48px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" />&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;<img width="48px" height="48px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" /></div> |
+| <img src="https://skillicons.dev/icons?i=python,cpp,rust,bash" /> | <div align="left"><img src="https://skillicons.dev/icons?i=kafka,rabbitmq" />&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;<img width="48px" height="48px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachespark/apachespark-original.svg"/>&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;<img width="48px" height="48px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apacheairflow/apacheairflow-original.svg"/>&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;<img width="48px" height="48px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/hadoop/hadoop-original.svg"/>&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;<img width="48px" height="48px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apache/apache-original.svg"/>&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;<img width="48px" height="48px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" />&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;<img width="48px" height="48px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" /></div> |
 
 | **Cloud & DevOps** | **Databases & Warehouses** |
 | --- | --- |
-| <div align="left"><img src="https://skillicons.dev/icons?i=aws,gcp,azure,docker,kubernetes,terraform,linux" /></div> | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,cassandra,redis,sqlite" />&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;<img width="48px" height="48px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/snowflake/snowflake-original.svg"/>&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;<img width="48px" height="48px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" /> |
+| <div align="left"><img src="https://skillicons.dev/icons?i=aws,gcp,azure,docker,kubernetes,terraform,linux" /></div> | <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb,cassandra,redis,sqlite" />&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;<img width="48px" height="48px" src="https://cdn.simpleicons.org/snowflake/29B5E8"/>&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;<img width="48px" height="48px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/googlecloud/googlecloud-original.svg" /> |
 
 | **Tools** | **Testing & BI** |
 | --- | --- |
