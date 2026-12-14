@@ -28,7 +28,7 @@ Researching algorithmic trading systems and real-time streaming pipelines, activ
 
 | **Languages** | **Data Engineering & Big Data** |
 | --- | --- |
-| <img src="https://skillicons.dev/icons?i=python,sql,java,scala,r,bash" /> | <div align="left"><img src="https://skillicons.dev/icons?i=kafka,spark,airflow,hadoop,rabbitmq" />&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;<img width="48px" height="48px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apache/apache-original.svg"/>&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;<img width="48px" height="48px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" />&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;<img width="48px" height="48px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" /></div> |
+| <img src="https://skillicons.dev/icons?i=python,cpp,rust,sql,java,scala,r,bash" /> | <div align="left"><img src="https://skillicons.dev/icons?i=kafka,spark,airflow,hadoop,rabbitmq" />&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;<img width="48px" height="48px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apache/apache-original.svg"/>&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;<img width="48px" height="48px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" />&hairsp;&hairsp;&hairsp;&hairsp;&hairsp;<img width="48px" height="48px" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" /></div> |
 
 | **Cloud & DevOps** | **Databases & Warehouses** |
 | --- | --- |
